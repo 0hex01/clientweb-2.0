@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=ClientWeb
+GenericName=Terminal Web Browser
+Comment=Open an interactive Chromium page beneath a terminal prompt
+Exec=/usr/bin/clientweb %u
+Icon=clientweb
+Terminal=false
+StartupNotify=true
+Categories=Network;WebBrowser;
+Keywords=terminal;browser;web;
